@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podología Integral - Nos ponemos en tus zapatos</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- TOP BAR -->
+  <div class="bg-cyan-900 text-cyan-100 text-xs py-2 px-4 text-center font-medium">
+    ✨ Atención Profesional y Calidez Médica • 📱 WhatsApp: +52 222 170 6475
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 group">
+        <div class="w-10 h-10 rounded-xl bg-cyan-600 flex items-center justify-center text-white shadow-md shadow-cyan-200 group-hover:scale-105 transition-transform duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+          </svg>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold tracking-tight text-slate-900 block leading-none">PODOLOGÍA INTEGRAL</span>
+          <span class="text-[10px] uppercase tracking-widest text-emerald-600 font-bold">Salud para tus pies</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#" class="text-sm font-medium text-slate-600 hover:text-cyan-600 transition-colors">Inicio</a>
+        <a href="#servicios" class="text-sm font-medium text-slate-600 hover:text-cyan-600 transition-colors">Servicios</a>
+        <a href="#valores" class="text-sm font-medium text-slate-600 hover:text-cyan-600 transition-colors">¿Por qué nosotros?</a>
+        <a href="#agendar" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-cyan-600 hover:bg-cyan-700 hover:shadow-lg hover:shadow-cyan-100 transition-all active:scale-95">
+          Agendar Cita
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-3 shadow-lg">
+      <a href="#" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-cyan-600 transition-colors">Inicio</a>
+      <a href="#servicios" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-cyan-600 transition-colors">Servicios</a>
+      <a href="#valores" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-cyan-600 transition-colors">¿Por qué nosotros?</a>
+      <a href="#agendar" class="block w-full text-center px-4 py-3 rounded-xl text-base font-semibold text-white bg-cyan-600 hover:bg-cyan-700 transition-colors">
+        Agendar Cita
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative bg-gradient-to-br from-cyan-50 via-white to-emerald-50/50 py-16 md:py-24 overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-40"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Clínica Especializada y Confiable
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.1]">
+            Cuidado integral para que camines <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-emerald-600">sin dolor</span>
+          </h1>
+
+          <!-- Phrase Highlight -->
+          <div class="bg-cyan-600/5 border-l-4 border-cyan-600 p-4 rounded-r-xl max-w-xl mx-auto lg:mx-0">
+            <p class="text-lg font-medium text-cyan-900 italic">
+              "Nos ponemos en tus zapatos"
+            </p>
+          </div>
+
+          <p class="text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Especialistas en salud podológica dedicados a prevenir, diagnosticar y tratar de forma segura y profesional las afecciones de tus pies. Tu bienestar es nuestra prioridad.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#agendar" class="inline-flex items-center justify-center px-8 py-4 rounded-xl text-base font-bold text-white bg-cyan-600 hover:bg-cyan-700 shadow-lg shadow-cyan-100 hover:shadow-cyan-200/50 transition-all hover:-translate-y-0.5 active:translate-y-0">
+              <i data-lucide="calendar" class="w-5 h-5 mr-2"></i>
+              Agendar mi Cita Hoy
+            </a>
+            <a href="#servicios" class="inline-flex items-center justify-center px-8 py-4 rounded-xl text-base font-bold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 shadow-sm transition-all hover:-translate-y-0.5">
+              Conocer Servicios
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="pt-6 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 border-t border-slate-100">
+            <div class="text-center lg:text-left">
+              <p class="text-2xl font-bold text-cyan-700">100%</p>
+              <p class="text-xs text-slate-500">Esterilizado</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="text-2xl font-bold text-emerald-700">Personalizado</p>
+              <p class="text-xs text-slate-500">Tratamiento único</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="text-2xl font-bold text-slate-800">Sin Dolor</p>
+              <p class="text-xs text-slate-500">Técnicas avanzadas</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right image visual -->
+        <div class="lg:col-span-5 relative flex justify-center">
+          <div class="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden bg-gradient-to-tr from-cyan-100 to-emerald-100 p-3 shadow-xl">
+            <div class="w-full h-full rounded-[20px] overflow-hidden bg-white relative">
+              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" alt="Consultorio de Podología Integral profesional y limpio" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800'">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent"></div>
+              
+              <!-- Floating info tag -->
+              <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur p-4 rounded-xl shadow-lg flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700">
+                  <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Salud y Seguridad</p>
+                  <p class="text-xs text-slate-500">Protocolos médicos rigurosos</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALORES Y CONFIANZA -->
+  <section id="valores" class="py-16 bg-white border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-bold text-slate-900">Tu bienestar está en las mejores manos</h2>
+        <p class="text-slate-500 mt-2">Combinamos experiencia clínica, tecnología de punta y un trato sumamente humano.</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-6 rounded-2xl bg-slate-50 hover:bg-slate-100/70 transition-all border border-slate-100">
+          <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center mb-4">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Especialistas Calificados</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Nuestro equipo cuenta con estudios certificados y actualización constante para ofrecerte tratamientos efectivos.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 hover:bg-slate-100/70 transition-all border border-slate-100">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Máxima Higiene</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Todo el instrumental clínico pasa por un estricto proceso de autoclave y esterilización antes de cada consulta.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 hover:bg-slate-100/70 transition-all border border-slate-100">
+          <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center mb-4">
+            <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Enfoque Humano</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Entendemos el dolor de una afección podal. Nos tomamos el tiempo para tratarte con extrema delicadeza y empatía.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS CLINICOS -->
+  <section id="servicios" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs uppercase tracking-widest text-cyan-600 font-bold">Nuestra Especialidad</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Soluciones Especializadas para tus Pies</h2>
+        <p class="text-lg text-slate-600">Tratamientos profesionales que devuelven la salud, estética y confort a tu pisada diaria.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Servicio Quiropodia -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-all flex flex-col group">
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600" alt="Quiropodia masaje y cuidado" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600'">
+            <div class="absolute top-4 right-4 bg-emerald-500 text-white text-xs px-2.5 py-1 rounded-full font-semibold">Salud Preventiva</div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Servicio de Quiropodia</h3>
+            <p class="text-slate-600 text-sm flex-grow leading-relaxed">
+              Corte correcto y profesional de uñas, exfoliación terapéutica de asperezas, hidratación profunda y masaje podal relajante para aliviar la fatiga diaria.
+            </p>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-semibold text-cyan-600">Recomendado cada 4 semanas</span>
+              <a href="#agendar" onclick="selectServiceDirect('quiropodia')" class="inline-flex items-center text-xs font-bold text-slate-800 hover:text-cyan-600 transition-colors">
+                Seleccionar <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Onicomicosis -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-all flex flex-col group">
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=600" alt="Tratamiento de Onicomicosis clínica" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=600'">
+            <div class="absolute top-4 right-4 bg-emerald-500 text-white text-xs px-2.5 py-1 rounded-full font-semibold">Resultados Reales</div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Onicomicosis</h3>
+            <p class="text-slate-600 text-sm flex-grow leading-relaxed">
+              Tratamiento correctivo contra hongos en las uñas. Incluye limado clínico de áreas dañadas y aplicación de tratamientos avanzados para restaurar la apariencia natural.
+            </p>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-semibold text-cyan-600">Tratamiento antimicótico</span>
+              <a href="#agendar" onclick="selectServiceDirect('onicomicosis')" class="inline-flex items-center text-xs font-bold text-slate-800 hover:text-cyan-600 transition-colors">
+                Seleccionar <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Onicocriptosis -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-all flex flex-col group">
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=600" alt="Alivio uña enterrada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=600'">
+            <div class="absolute top-4 right-4 bg-red-500 text-white text-xs px-2.5 py-1 rounded-full font-semibold">Alivio Inmediato</div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Onicocriptosis</h3>
+            <p class="text-slate-600 text-sm flex-grow leading-relaxed">
+              Extracción delicada de la espícula (uña enterrada) para aliviar de inmediato la inflamación, el dolor y evitar posibles infecciones. Tratamiento higiénico.
+            </p>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-semibold text-cyan-600">Alivio de dolor agudo</span>
+              <a href="#agendar" onclick="selectServiceDirect('onicocriptosis')" class="inline-flex items-center text-xs font-bold text-slate-800 hover:text-cyan-600 transition-colors">
+                Seleccionar <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matricectomía -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-all flex flex-col group">
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600" alt="Procedimiento de matricectomia sin dolor" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600'">
+            <div class="absolute top-4 right-4 bg-emerald-500 text-white text-xs px-2.5 py-1 rounded-full font-semibold">Solución Definitiva</div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Matricectomía</h3>
+            <p class="text-slate-600 text-sm flex-grow leading-relaxed">
+              ¿Uñas enterradas frecuentes? Realizamos el retiro total o parcial de la uña con técnicas especiales que no causan dolor y no requieren anestesia tradicional.
+            </p>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-semibold text-cyan-600">Sin anestesia, sin dolor</span>
+              <a href="#agendar" onclick="selectServiceDirect('matricectomia')" class="inline-flex items-center text-xs font-bold text-slate-800 hover:text-cyan-600 transition-colors">
+                Seleccionar <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plantillas Personalizadas -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-all flex flex-col group md:col-span-2 lg:col-span-1 max-w-md mx-auto md:max-w-full">
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=600" alt="Plantillas ortopedicas personalizadas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=600'">
+            <div class="absolute top-4 right-4 bg-cyan-600 text-white text-xs px-2.5 py-1 rounded-full font-semibold">Ortopedia Personalizada</div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Plantillas</h3>
+            <p class="text-slate-600 text-sm flex-grow leading-relaxed">
+              Diseño y fabricación de plantillas terapéuticas 100% personalizadas según tu tipo de pisada. Ideal para pie plano, fascitis plantar o espolón calcáneo.
+            </p>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-semibold text-cyan-600">Estudio personalizado</span>
+              <a href="#agendar" onclick="selectServiceDirect('plantillas')" class="inline-flex items-center text-xs font-bold text-slate-800 hover:text-cyan-600 transition-colors">
+                Seleccionar <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE AGENDADO (THE STEPPER) -->
+  <section id="agendar" class="py-20 bg-white relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Stepper Header -->
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-extrabold text-slate-900">Agenda tu Consulta en Minutos</h2>
+        <p class="text-slate-500 mt-2">Sigue los sencillos pasos para programar tu atención profesional.</p>
+        
+        <!-- Step Progress Indicator -->
+        <div class="flex items-center justify-center gap-2 mt-8 max-w-md mx-auto">
+          <!-- Step 1 Badge -->
+          <div id="step-badge-1" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-cyan-600 text-white transition-all duration-300">
+            <span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-[10px]">1</span>
+            Servicio
+          </div>
+          <div class="h-0.5 w-8 bg-slate-200" id="step-line-1"></div>
+          
+          <!-- Step 2 Badge -->
+          <div id="step-badge-2" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-500 transition-all duration-300">
+            <span class="w-5 h-5 rounded-full bg-slate-200 flex items-center justify-center text-[10px]">2</span>
+            Cuestionario
+          </div>
+          <div class="h-0.5 w-8 bg-slate-200" id="step-line-2"></div>
+          
+          <!-- Step 3 Badge -->
+          <div id="step-badge-3" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-slate-100 text-slate-500 transition-all duration-300">
+            <span class="w-5 h-5 rounded-full bg-slate-200 flex items-center justify-center text-[10px]">3</span>
+            Fecha y Hora
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Booking Container with Shadow -->
+      <div class="bg-white border border-slate-100 rounded-3xl shadow-xl shadow-slate-100/50 p-6 sm:p-10 min-h-[480px] flex flex-col justify-between">
+        
+        <!-- STEP 1: SERVICE SELECTION -->
+        <div id="booking-step-1" class="space-y-6">
+          <div class="border-b border-slate-100 pb-4">
+            <h3 class="text-lg font-bold text-slate-900">Paso 1: Selecciona el servicio que necesitas</h3>
+            <p class="text-sm text-slate-500">Puedes elegir uno de nuestros servicios médicos especializados.</p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- Quiropodia -->
+            <label class="flex items-start gap-4 p-4 rounded-2xl border border-slate-200 hover:border-cyan-500 hover:bg-cyan-50/20 cursor-pointer transition-all">
+              <input type="radio" name="selected_service" value="Servicio Quiropodia" class="mt-1 h-5 w-5 text-cyan-600 focus:ring-cyan-500 border-slate-300 rounded" checked>
+              <div class="flex-grow">
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-slate-900">Servicio de Quiropodia</span>
+                  <span class="text-xs bg-cyan-100 text-cyan-800 px-2 py-0.5 rounded font-medium">Básico/Preventivo</span>
+                </div>
+                <p class="text-slate-600 text-xs mt-1">Corte de uñas correcto, exfoliación y masaje podal relajante.</p>
+              </div>
+            </label>
+
+            <!-- Onicomicosis -->
+            <label class="flex items-start gap-4 p-4 rounded-2xl border border-slate-200 hover:border-cyan-500 hover:bg-cyan-50/20 cursor-pointer transition-all">
+              <input type="radio" name="selected_service" value="Tratamiento de Onicomicosis" class="mt-1 h-5 w-5 text-cyan-600 focus:ring-cyan-500 border-slate-300 rounded">
+              <div class="flex-grow">
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-slate-900">Onicomicosis</span>
+                  <span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-medium">Especializado</span>
+                </div>
+                <p class="text-slate-600 text-xs mt-1">Limado y tratamiento tópico especializado para eliminar hongos de las uñas.</p>
+              </div>
+            </label>
+
+            <!-- Onicocriptosis -->
+            <label class="flex items-start gap-4 p-4 rounded-2xl border border-slate-200 hover:border-cyan-500 hover:bg-cyan-50/20 cursor-pointer transition-all">
+              <input type="radio" name="selected_service" value="Onicocriptosis (Uña enterrada)" class="mt-1 h-5 w-5 text-cyan-600 focus:ring-cyan-500 border-slate-300 rounded">
+              <div class="flex-grow">
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-slate-900">Onicocriptosis (Uña enterrada)</span>
+                  <span class="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-medium">Alivio inmediato</span>
+                </div>
+                <p class="text-slate-600 text-xs mt-1">Extracción higiénica de la espícula de uña enterrada para eliminar dolor e inflamación.</p>
+              </div>
+            </label>
+
+            <!-- Matricectomia -->
+            <label class="flex items-start gap-4 p-4 rounded-2xl border border-slate-200 hover:border-cyan-500 hover:bg-cyan-50/20 cursor-pointer transition-all">
+              <input type="radio" name="selected_service" value="Matricectomía (Solución definitiva)" class="mt-1 h-5 w-5 text-cyan-600 focus:ring-cyan-500 border-slate-300 rounded">
+              <div class="flex-grow">
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-slate-900">Matricectomía (Sin anestesia / Sin dolor)</span>
+                  <span class="text-xs bg-red-100 text-red-800 px-2 py-0.5 rounded font-medium">Procedimiento avanzado</span>
+                </div>
+                <p class="text-slate-600 text-xs mt-1">Retiro total de la uña con afección recurrente. Técnica innovadora, cómoda y sin dolor.</p>
+              </div>
+            </label>
+
+            <!-- Plantillas -->
+            <label class="flex items-start gap-4 p-4 rounded-2xl border border-slate-200 hover:border-cyan-500 hover:bg-cyan-50/20 cursor-pointer transition-all">
+              <input type="radio" name="selected_service" value="Plantillas Personalizadas" class="mt-1 h-5 w-5 text-cyan-600 focus:ring-cyan-500 border-slate-300 rounded">
+              <div class="flex-grow">
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-slate-900">Plantillas 100% Personalizadas</span>
+                  <span class="text-xs bg-blue-100 text-blue-800 px-2 py-0.5 rounded font-medium">Estudio y Soporte</span>
+                </div>
+                <p class="text-slate-600 text-xs mt-1">Análisis de pisada y elaboración de plantillas ortopédicas adaptadas perfectamente a tu pie.</p>
+              </div>
+            </label>
+          </div>
+
+          <div class="flex justify-end pt-4">
+            <button onclick="goToStep(2)" class="px-6 py-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-bold inline-flex items-center gap-2 transition-all">
+              Continuar <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: MEDICAL SURVEY -->
+        <div id="booking-step-2" class="hidden space-y-6">
+          <div class="border-b border-slate-100 pb-4">
+            <h3 class="text-lg font-bold text-slate-900">Paso 2: Cuestionario Médico de Seguridad</h3>
+            <p class="text-sm text-slate-500">Nos importa tu salud. Estas preguntas son fundamentales para prepararnos óptimamente.</p>
+          </div>
+
+          <div class="space-y-5">
+            <!-- 1. Diabetic -->
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-2">1. ¿Es usted diabético/a?</label>
+              <div class="grid grid-cols-2 gap-4">
+                <label class="flex items-center justify-center p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-sm font-medium transition-colors">
+                  <input type="radio" name="diabetic" value="Sí" class="mr-2 text-cyan-600 focus:ring-cyan-500"> Sí
+                </label>
+                <label class="flex items-center justify-center p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-sm font-medium transition-colors">
+                  <input type="radio" name="diabetic" value="No" class="mr-2 text-cyan-600 focus:ring-cyan-500" checked> No
+                </label>
+              </div>
+            </div>
+
+            <!-- 2. Kidney Problems -->
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-2">2. ¿Padece de problemas renales?</label>
+              <div class="grid grid-cols-2 gap-4">
+                <label class="flex items-center justify-center p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-sm font-medium transition-colors">
+                  <input type="radio" name="kidney" value="Sí" class="mr-2 text-cyan-600 focus:ring-cyan-500"> Sí
+                </label>
+                <label class="flex items-center justify-center p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-sm font-medium transition-colors">
+                  <input type="radio" name="kidney" value="No" class="mr-2 text-cyan-600 focus:ring-cyan-500" checked> No
+                </label>
+              </div>
+            </div>
+
+            <!-- 3. Age -->
+            <div>
+              <label for="survey-age" class="block text-sm font-semibold text-slate-800 mb-2">3. Edad del Paciente (Años)</label>
+              <input type="number" id="survey-age" min="1" max="110" placeholder="Ej. 34" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 text-sm font-medium text-slate-800 outline-none">
+            </div>
+
+            <!-- 4. Other Diseases -->
+            <div>
+              <label for="survey-diseases" class="block text-sm font-semibold text-slate-800 mb-2">4. ¿Padece de otras enfermedades? (Opcional)</label>
+              <textarea id="survey-diseases" rows="2" placeholder="Describa brevemente si padece hipertensión, problemas circulatorios u otras. Si no tiene, ignore este campo." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 text-sm font-medium text-slate-800 outline-none resize-none"></textarea>
+            </div>
+
+            <!-- 5. Service Type (At Clinic vs Home) -->
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-2">5. Modalidad de la Atención</label>
+              <div class="grid grid-cols-2 gap-4">
+                <label class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-cyan-600 bg-cyan-50/20 cursor-pointer text-center group transition-all" id="mode-clinic-label">
+                  <input type="radio" name="service_mode" value="En Clínica" class="sr-only" checked onclick="toggleServiceMode('clinic')">
+                  <i data-lucide="building" class="w-5 h-5 text-cyan-600 mb-1"></i>
+                  <span class="text-sm font-bold text-slate-900">En Clínica</span>
+                  <span class="text-[10px] text-slate-500">Sin costo extra</span>
+                </label>
+                <label class="flex flex-col items-center justify-center p-4 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-center group transition-all" id="mode-home-label">
+                  <input type="radio" name="service_mode" value="Servicio a Domicilio (+ Costo Extra)" class="sr-only" onclick="toggleServiceMode('home')">
+                  <i data-lucide="home" class="w-5 h-5 text-slate-400 group-hover:text-cyan-600 mb-1" id="mode-home-icon"></i>
+                  <span class="text-sm font-bold text-slate-700" id="mode-home-title">A Domicilio</span>
+                  <span class="text-[10px] text-slate-500">Aplica cargo adicional</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-between pt-4 border-t border-slate-100">
+            <button onclick="goToStep(1)" class="px-6 py-3 rounded-xl border border-slate-200 text-slate-700 font-bold hover:bg-slate-50 inline-flex items-center gap-2 transition-all">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i> Regresar
+            </button>
+            <button onclick="validateAndGoToStep3()" class="px-6 py-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-bold inline-flex items-center gap-2 transition-all">
+              Siguiente Paso <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3: CALENDAR & TIMEO -->
+        <div id="booking-step-3" class="hidden space-y-6">
+          <div class="border-b border-slate-100 pb-4">
+            <h3 class="text-lg font-bold text-slate-900">Paso 3: Selecciona Fecha y Hora</h3>
+            <p class="text-sm text-slate-500">Horarios disponibles: Lunes a Sábado, de 10:00 AM a 6:00 PM.</p>
+          </div>
+
+          <!-- Calendar + Time Grid layout -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Calendar UI -->
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-sm font-bold text-slate-800" id="calendar-month-year">Julio 2026</span>
+                <div class="flex gap-1">
+                  <button onclick="prevMonth()" class="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50">
+                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                  </button>
+                  <button onclick="nextMonth()" class="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50">
+                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Days Grid Header -->
+              <div class="grid grid-cols-7 gap-1 text-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">
+                <div>Do</div><div>Lu</div><div>Ma</div><div>Mi</div><div>Ju</div><div>Vi</div><div>Sá</div>
+              </div>
+
+              <!-- Days Number Grid -->
+              <div class="grid grid-cols-7 gap-1 text-center text-sm" id="calendar-days-grid">
+                <!-- Javascript will inject days -->
+              </div>
+              <p class="text-[11px] text-slate-400 mt-3 flex items-center gap-1">
+                <i data-lucide="info" class="w-3.5 h-3.5 text-cyan-600"></i> Los domingos la clínica permanece cerrada.
+              </p>
+            </div>
+
+            <!-- Time Slots Grid -->
+            <div>
+              <p class="text-sm font-semibold text-slate-800 mb-3" id="selected-date-text">
+                Selecciona una fecha en el calendario
+              </p>
+
+              <div class="grid grid-cols-2 gap-2" id="time-slots-container">
+                <!-- JS will render time slots once a day is picked -->
+                <div class="col-span-2 py-8 text-center text-xs text-slate-400 border border-dashed border-slate-200 rounded-2xl">
+                  Selecciona un día disponible para ver horarios
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-between pt-4 border-t border-slate-100">
+            <button onclick="goToStep(2)" class="px-6 py-3 rounded-xl border border-slate-200 text-slate-700 font-bold hover:bg-slate-50 inline-flex items-center gap-2 transition-all">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i> Regresar
+            </button>
+            <button id="final-schedule-btn" onclick="openConfirmationModal()" disabled class="px-8 py-3 rounded-xl bg-slate-300 text-slate-500 font-bold inline-flex items-center gap-2 cursor-not-allowed transition-all">
+              Agendar <i data-lucide="calendar-check" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION / WHATSAPP REDIRECTION MODAL -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-in fade-in zoom-in duration-200">
+      <div class="text-center space-y-4">
+        <!-- Icon -->
+        <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+          <i data-lucide="check-circle" class="w-8 h-8"></i>
+        </div>
+        
+        <h3 class="text-2xl font-bold text-slate-950">¡Todo listo para agendar!</h3>
+        <p class="text-slate-600 text-sm">
+          Al presionar "Confirmar", tu horario se reservará en la nube permanentemente para evitar que alguien más lo tome, y te redirigiremos a WhatsApp con los detalles.
+        </p>
+
+        <!-- Summary -->
+        <div class="bg-slate-50 rounded-2xl p-4 text-left border border-slate-100 text-sm space-y-2">
+          <p><span class="font-semibold text-slate-500">Servicio:</span> <span id="summary-service" class="font-bold text-slate-800"></span></p>
+          <p><span class="font-semibold text-slate-500">Modalidad:</span> <span id="summary-mode" class="font-bold text-slate-800"></span></p>
+          <p><span class="font-semibold text-slate-500">Paciente:</span> <span id="summary-patient" class="font-bold text-slate-800"></span></p>
+          <p><span class="font-semibold text-slate-500">Fecha y Hora:</span> <span id="summary-datetime" class="font-bold text-emerald-600"></span></p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-col gap-2 pt-2">
+          <button id="modal-confirm-btn" onclick="confirmAndRedirect()" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold flex items-center justify-center gap-2 shadow-lg shadow-emerald-100 transition-colors">
+            <i data-lucide="send" class="w-5 h-5"></i> Confirmar y Enviar WhatsApp
+          </button>
+          <button id="modal-cancel-btn" onclick="closeConfirmationModal()" class="w-full py-3 rounded-xl border border-slate-200 text-slate-700 font-semibold hover:bg-slate-50 transition-colors">
+            Modificar Datos
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTICE TOAST (Custom Modal instead of Alerts) -->
+  <div id="toast-modal" class="hidden fixed bottom-6 right-6 z-50 bg-slate-900 text-white rounded-2xl p-4 shadow-xl max-w-sm flex items-center gap-3 animate-bounce">
+    <div class="p-1 rounded-full bg-red-500 text-white" id="toast-icon-container">
+      <i data-lucide="alert-circle" class="w-5 h-5"></i>
+    </div>
+    <p class="text-sm font-semibold" id="toast-message">Por favor, rellene los campos obligatorios.</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-12 mt-auto border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <span class="text-white text-lg font-bold tracking-tight block">PODOLOGÍA INTEGRAL</span>
+          <p class="text-xs text-emerald-500 font-semibold uppercase mt-1">"Nos ponemos en tus zapatos"</p>
+          <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+            Brindamos atención de salud para tus pies con profesionalismo, calidez y las mejores técnicas clínicas sin dolor.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Horarios de Atención</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Lunes a Sábado: 10:00 AM - 6:00 PM</li>
+            <li class="text-red-400">Domingos: Cerrado</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Ubicación y Contacto</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-cyan-400"></i> +52 222 170 6475
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i> Puebla, México
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 mt-8 pt-8 text-center text-xs text-slate-500">
+        &copy; 2026 Podología Integral. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- REAL-TIME CLOUD STORAGE & LOGIC INTERACTION (Type Module for Firebase imports) -->
+  <script type="module">
+    // Import Firebase Client libraries dynamically
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInWithCustomToken, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // App State Configuration
+    window.selectedService = "Servicio Quiropodia";
+    window.isDiabetic = "No";
+    window.hasKidneyProblems = "No";
+    window.patientAge = "";
+    window.otherDiseases = "";
+    window.serviceMode = "En Clínica";
+    window.currentStep = 1;
+    
+    // Calendar dates state
+    window.currentDate = new Date(); // Current viewing date in calendar
+    window.selectedDate = null;      // Selected Date object
+    window.selectedTime = null;      // Selected time slot string (e.g. "11:00")
+
+    // Set of booked slots (synchronized in real-time with Firestore)
+    const bookedSlots = new Set();
+
+    // Setup Firebase Environment variables safely
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'podologia-integral-app';
+    let firebaseConfig = {};
+    try {
+      firebaseConfig = JSON.parse(__firebase_config);
+    } catch(e) {
+      // Safe fallback placeholder for local tests
+      firebaseConfig = {
+        apiKey: "",
+        authDomain: "mock-project.firebaseapp.com",
+        projectId: "mock-project",
+        storageBucket: "mock-project.appspot.com",
+        messagingSenderId: "12345678",
+        appId: "1:1234:web:1234"
+      };
+    }
+
+    // Initialize Cloud Services
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    let currentUserInstance = null;
+
+    // RULE 3 - Authenticate FIRST before running queries
+    const initCloudAuth = async () => {
+      try {
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+      } catch (err) {
+        console.error("Autenticación fallida:", err);
+      }
+    };
+
+    onAuthStateChanged(auth, (user) => {
+      currentUserInstance = user;
+      if (user) {
+        // Start listening to cloud bookings synchronously
+        setupAppointmentsCloudListener();
+      }
+    });
+
+    // Run auth immediately
+    initCloudAuth();
+
+    // RULE 1 & RULE 2 - Firestore Real-time Synced Appointments Listener
+    function setupAppointmentsCloudListener() {
+      if (!currentUserInstance) return;
+
+      // Strict Path structure for public shared bookings
+      const appointmentsCollectionRef = collection(db, 'artifacts', appId, 'public', 'data', 'appointments');
+
+      onSnapshot(appointmentsCollectionRef, (snapshot) => {
+        bookedSlots.clear();
+        snapshot.forEach((doc) => {
+          // Document ID contains the "YYYY-MM-DD_HH:MM" key
+          bookedSlots.add(doc.id);
+        });
+
+        // Live refresh views
+        if (window.selectedDate) {
+          updateTimeSlots();
+        }
+        renderCalendar();
+      }, (error) => {
+        console.error("Error sincronizando citas en tiempo real:", error);
+      });
+    }
+
+    // Save a booked slot to the database permanently
+    async function saveAppointmentToCloud(slotKey, bookingInfo) {
+      if (!currentUserInstance) return;
+      try {
+        const appointmentDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'appointments', slotKey);
+        await setDoc(appointmentDocRef, {
+          ...bookingInfo,
+          createdAt: Date.now()
+        });
+      } catch (err) {
+        console.error("Error guardando cita en la nube:", err);
+        showToast("Error de conexión. Inténtalo de nuevo.");
+      }
+    }
+
+    // Helpers
+    function getFormattedDateString(date) {
+      if (!date) return "";
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, '0');
+      const d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    window.showToast = function(message, isError = true) {
+      const toast = document.getElementById('toast-modal');
+      const text = document.getElementById('toast-message');
+      const iconContainer = document.getElementById('toast-icon-container');
+      
+      text.textContent = message;
+      if (isError) {
+        iconContainer.className = "p-1 rounded-full bg-red-500 text-white";
+        iconContainer.innerHTML = '<i data-lucide="alert-circle" class="w-5 h-5"></i>';
+      } else {
+        iconContainer.className = "p-1 rounded-full bg-emerald-500 text-white";
+        iconContainer.innerHTML = '<i data-lucide="check" class="w-5 h-5"></i>';
+      }
+      lucide.createIcons();
+      
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4000);
+    }
+
+    // Direct Service selection from service cards
+    window.selectServiceDirect = function(serviceId) {
+      const radioMap = {
+        'quiropodia': 'Servicio Quiropodia',
+        'onicomicosis': 'Tratamiento de Onicomicosis',
+        'onicocriptosis': 'Onicocriptosis (Uña enterrada)',
+        'matricectomia': 'Matricectomía (Solución definitiva)',
+        'plantillas': 'Plantillas Personalizadas'
+      };
+      
+      const targetVal = radioMap[serviceId];
+      const radios = document.getElementsByName('selected_service');
+      for (let r of radios) {
+        if (r.value === targetVal) {
+          r.checked = true;
+          break;
+        }
+      }
+      
+      // Update local state and jump to step 1 of booking
+      window.selectedService = targetVal;
+      window.goToStep(1);
+      
+      // Scroll smoothly to booking
+      document.getElementById('agendar').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Toggle Clinic vs Domicilio visually
+    window.toggleServiceMode = function(mode) {
+      const clinicLabel = document.getElementById('mode-clinic-label');
+      const homeLabel = document.getElementById('mode-home-label');
+      const homeIcon = document.getElementById('mode-home-icon');
+      const homeTitle = document.getElementById('mode-home-title');
+      
+      if (mode === 'clinic') {
+        window.serviceMode = "En Clínica";
+        clinicLabel.className = "flex flex-col items-center justify-center p-4 rounded-xl border-2 border-cyan-600 bg-cyan-50/20 cursor-pointer text-center group transition-all";
+        homeLabel.className = "flex flex-col items-center justify-center p-4 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-center group transition-all";
+        homeIcon.className = "w-5 h-5 text-slate-400 group-hover:text-cyan-600 mb-1";
+        homeTitle.className = "text-sm font-bold text-slate-700";
+      } else {
+        window.serviceMode = "Servicio a Domicilio (+ Costo Extra)";
+        homeLabel.className = "flex flex-col items-center justify-center p-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/20 cursor-pointer text-center group transition-all";
+        clinicLabel.className = "flex flex-col items-center justify-center p-4 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer text-center group transition-all";
+        homeIcon.className = "w-5 h-5 text-emerald-600 mb-1";
+        homeTitle.className = "text-sm font-bold text-slate-900";
+      }
+    }
+
+    // Navigation between steps
+    window.goToStep = function(step) {
+      // Hide all steps
+      document.getElementById('booking-step-1').classList.add('hidden');
+      document.getElementById('booking-step-2').classList.add('hidden');
+      document.getElementById('booking-step-3').classList.add('hidden');
+      
+      // Update badges
+      updateStepBadges(step);
+      
+      // Show current step
+      document.getElementById(`booking-step-${step}`).classList.remove('hidden');
+      window.currentStep = step;
+    }
+
+    function updateStepBadges(activeStep) {
+      const b1 = document.getElementById('step-badge-1');
+      const b2 = document.getElementById('step-badge-2');
+      const b3 = document.getElementById('step-badge-3');
+      const l1 = document.getElementById('step-line-1');
+      const l2 = document.getElementById('step-line-2');
+
+      // Helper reset
+      b1.className = "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition-all duration-300 ";
+      b2.className = "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition-all duration-300 ";
+      b3.className = "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition-all duration-300 ";
+      l1.className = "h-0.5 w-8 transition-colors duration-300 ";
+      l2.className = "h-0.5 w-8 transition-colors duration-300 ";
+
+      if (activeStep === 1) {
+        b1.className += "bg-cyan-600 text-white";
+        b2.className += "bg-slate-100 text-slate-500";
+        b3.className += "bg-slate-100 text-slate-500";
+        l1.className += "bg-slate-200";
+        l2.className += "bg-slate-200";
+      } else if (activeStep === 2) {
+        b1.className += "bg-emerald-600 text-white";
+        b2.className += "bg-cyan-600 text-white shadow-md shadow-cyan-100";
+        b3.className += "bg-slate-100 text-slate-500";
+        l1.className += "bg-emerald-500";
+        l2.className += "bg-slate-200";
+      } else if (activeStep === 3) {
+        b1.className += "bg-emerald-600 text-white";
+        b2.className += "bg-emerald-600 text-white";
+        b3.className += "bg-cyan-600 text-white shadow-md shadow-cyan-100";
+        l1.className += "bg-emerald-500";
+        l2.className += "bg-emerald-500";
+      }
+    }
+
+    // Step 2 Form Validation
+    window.validateAndGoToStep3 = function() {
+      // Collect Step 1 state
+      const serviceRadios = document.getElementsByName('selected_service');
+      for (let r of serviceRadios) {
+        if (r.checked) {
+          window.selectedService = r.value;
+          break;
+        }
+      }
+
+      // Collect Step 2 state
+      const diabeticRadios = document.getElementsByName('diabetic');
+      for (let r of diabeticRadios) {
+        if (r.checked) {
+          window.isDiabetic = r.value;
+          break;
+        }
+      }
+
+      const kidneyRadios = document.getElementsByName('kidney');
+      for (let r of kidneyRadios) {
+        if (r.checked) {
+          window.hasKidneyProblems = r.value;
+          break;
+        }
+      }
+
+      const ageInput = document.getElementById('survey-age').value.trim();
+      if (!ageInput) {
+        showToast("Por favor, ingrese la edad del paciente.");
+        return;
+      }
+      window.patientAge = parseInt(ageInput);
+      if (isNaN(window.patientAge) || window.patientAge < 1 || window.patientAge > 115) {
+        showToast("Por favor, introduzca una edad válida.");
+        return;
+      }
+
+      window.otherDiseases = document.getElementById('survey-diseases').value.trim();
+      if (!window.otherDiseases) {
+        window.otherDiseases = "Ninguna";
+      }
+
+      // Safe step change
+      goToStep(3);
+      renderCalendar();
+      updateTimeSlots();
+    }
+
+    // --- CALENDAR SYSTEM ---
+    const monthNames = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+
+    window.prevMonth = function() {
+      window.currentDate.setMonth(window.currentDate.getMonth() - 1);
+      renderCalendar();
+    }
+
+    window.nextMonth = function() {
+      window.currentDate.setMonth(window.currentDate.getMonth() + 1);
+      renderCalendar();
+    }
+
+    window.renderCalendar = function() {
+      const monthYearText = document.getElementById('calendar-month-year');
+      const daysGrid = document.getElementById('calendar-days-grid');
+      
+      if (!monthYearText || !daysGrid) return;
+
+      monthYearText.textContent = `${monthNames[window.currentDate.getMonth()]} ${window.currentDate.getFullYear()}`;
+      daysGrid.innerHTML = "";
+
+      // First day of current month
+      const firstDayOfMonth = new Date(window.currentDate.getFullYear(), window.currentDate.getMonth(), 1);
+      const startingDay = firstDayOfMonth.getDay(); // 0 is Sunday, 1 is Monday
+
+      // Number of days in current month
+      const totalDays = new Date(window.currentDate.getFullYear(), window.currentDate.getMonth() + 1, 0).getDate();
+
+      // Days of previous month placeholder (empty cells)
+      for (let i = 0; i < startingDay; i++) {
+        const placeholder = document.createElement('div');
+        placeholder.className = "py-2.5 text-transparent select-none";
+        placeholder.textContent = "-";
+        daysGrid.appendChild(placeholder);
+      }
+
+      // Today context to avoid choosing past dates
+      const today = new Date();
+      today.setHours(0,0,0,0);
+
+      // Render actual days
+      for (let day = 1; day <= totalDays; day++) {
+        const loopDate = new Date(window.currentDate.getFullYear(), window.currentDate.getMonth(), day);
+        const dayBtn = document.createElement('button');
+        dayBtn.textContent = day;
+        dayBtn.type = "button";
+        
+        const isSunday = (loopDate.getDay() === 0);
+        const isPast = (loopDate < today);
+        const isSelected = window.selectedDate && 
+                           window.selectedDate.getDate() === day && 
+                           window.selectedDate.getMonth() === window.currentDate.getMonth() && 
+                           window.selectedDate.getFullYear() === window.currentDate.getFullYear();
+
+        let btnClass = "py-2 w-full rounded-xl text-sm font-semibold transition-all focus:outline-none flex items-center justify-center ";
+
+        if (isSunday) {
+          // Disabled sundays
+          btnClass += "text-slate-300 cursor-not-allowed bg-slate-50/50";
+          dayBtn.disabled = true;
+        } else if (isPast) {
+          // Disabled past dates
+          btnClass += "text-slate-300 cursor-not-allowed";
+          dayBtn.disabled = true;
+        } else if (isSelected) {
+          // Selected
+          btnClass += "bg-cyan-600 text-white shadow-md shadow-cyan-100 scale-105 ring-2 ring-cyan-400";
+        } else {
+          // Standard day
+          btnClass += "text-slate-700 hover:bg-cyan-50 hover:text-cyan-600";
+          dayBtn.onclick = () => selectDay(day);
+        }
+
+        dayBtn.className = btnClass;
+        daysGrid.appendChild(dayBtn);
+      }
+    }
+
+    window.selectDay = function(day) {
+      window.selectedDate = new Date(window.currentDate.getFullYear(), window.currentDate.getMonth(), day);
+      window.selectedTime = null; // reset selected time slot
+      document.getElementById('final-schedule-btn').disabled = true;
+      document.getElementById('final-schedule-btn').className = "px-8 py-3 rounded-xl bg-slate-300 text-slate-500 font-bold inline-flex items-center gap-2 cursor-not-allowed transition-all";
+      
+      renderCalendar(); // Rerender to highlight selected day
+      updateTimeSlots();
+    }
+
+    // --- TIME SLOTS SYSTEM ---
+    const availableHours = ["10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00"];
+
+    window.updateTimeSlots = function() {
+      const container = document.getElementById('time-slots-container');
+      const dateTextText = document.getElementById('selected-date-text');
+
+      if (!container || !dateTextText) return;
+
+      if (!window.selectedDate) {
+        dateTextText.textContent = "Selecciona una fecha en el calendario";
+        container.innerHTML = `
+          <div class="col-span-2 py-8 text-center text-xs text-slate-400 border border-dashed border-slate-200 rounded-2xl">
+            Selecciona un día disponible para ver horarios
+          </div>
+        `;
+        return;
+      }
+
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      dateTextText.textContent = `Horarios para el ${window.selectedDate.toLocaleDateString('es-MX', options)}`;
+      container.innerHTML = "";
+
+      const dateStr = getFormattedDateString(window.selectedDate);
+
+      availableHours.forEach(hour => {
+        const slotKey = `${dateStr}_${hour}`;
+        const isOcupado = bookedSlots.has(slotKey);
+        const isTimeSelected = (window.selectedTime === hour);
+
+        const slotBtn = document.createElement('button');
+        slotBtn.type = "button";
+        
+        let displayHour = hour;
+        // Convert to 12-hour format for patient readability
+        const hourNum = parseInt(hour.split(":")[0]);
+        const suffix = hourNum >= 12 ? "PM" : "AM";
+        const readableHour = `${hourNum > 12 ? hourNum - 12 : hourNum}:00 ${suffix}`;
+        
+        slotBtn.innerHTML = `<span>${readableHour}</span>`;
+
+        if (isOcupado) {
+          slotBtn.className = "py-3 border border-slate-200 bg-slate-100 text-slate-400 text-xs rounded-xl flex items-center justify-center gap-1 cursor-not-allowed font-medium select-none";
+          slotBtn.innerHTML += `<span class="bg-slate-200 text-slate-500 px-1.5 py-0.5 rounded text-[9px] uppercase font-bold">Ocupado</span>`;
+          slotBtn.disabled = true;
+        } else if (isTimeSelected) {
+          slotBtn.className = "py-3 bg-emerald-600 text-white text-sm font-bold rounded-xl flex items-center justify-center gap-1 scale-105 shadow-md shadow-emerald-100 ring-2 ring-emerald-400 transition-all";
+          slotBtn.onclick = () => selectTimeSlot(hour);
+        } else {
+          slotBtn.className = "py-3 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl flex items-center justify-center gap-1 hover:border-cyan-500 hover:bg-cyan-50/20 transition-all";
+          slotBtn.onclick = () => selectTimeSlot(hour);
+        }
+
+        container.appendChild(slotBtn);
+      });
+    }
+
+    window.selectTimeSlot = function(hour) {
+      window.selectedTime = hour;
+      updateTimeSlots();
+      
+      // Enable scheduling final button
+      const actionBtn = document.getElementById('final-schedule-btn');
+      actionBtn.disabled = false;
+      actionBtn.className = "px-8 py-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-bold inline-flex items-center gap-2 shadow-lg shadow-cyan-100 transition-all active:scale-95";
+    }
+
+    // --- MODAL & REDIRECTION ACTIONS ---
+    window.openConfirmationModal = function() {
+      if (!window.selectedDate || !window.selectedTime) {
+        showToast("Por favor, seleccione fecha y hora para continuar.");
+        return;
+      }
+
+      // Fill summary info
+      document.getElementById('summary-service').textContent = window.selectedService;
+      document.getElementById('summary-mode').textContent = window.serviceMode;
+      document.getElementById('summary-patient').textContent = `Paciente de ${window.patientAge} años (Diabético: ${window.isDiabetic}, Renal: ${window.hasKidneyProblems})`;
+      
+      const options = { weekday: 'long', day: 'numeric', month: 'long' };
+      const formattedDate = window.selectedDate.toLocaleDateString('es-MX', options);
+      
+      // Format time readable
+      const hourNum = parseInt(window.selectedTime.split(":")[0]);
+      const suffix = hourNum >= 12 ? "PM" : "AM";
+      const readableHour = `${hourNum > 12 ? hourNum - 12 : hourNum}:00 ${suffix}`;
+
+      document.getElementById('summary-datetime').textContent = `${formattedDate} a las ${readableHour}`;
+
+      // Open Modal
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    window.closeConfirmationModal = function() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+    }
+
+    window.confirmAndRedirect = async function() {
+      if (!window.selectedDate || !window.selectedTime) return;
+
+      const dateStr = getFormattedDateString(window.selectedDate);
+      const slotKey = `${dateStr}_${window.selectedTime}`;
+
+      // Disable modal buttons to prevent double click
+      const confirmBtn = document.getElementById('modal-confirm-btn');
+      const cancelBtn = document.getElementById('modal-cancel-btn');
+      if (confirmBtn) confirmBtn.disabled = true;
+      if (cancelBtn) cancelBtn.disabled = true;
+
+      // Save Booking details to Firestore Cloud Database immediately
+      const bookingData = {
+        service: window.selectedService,
+        mode: window.serviceMode,
+        diabetic: window.isDiabetic,
+        kidneyProblems: window.hasKidneyProblems,
+        age: window.patientAge,
+        otherDiseases: window.otherDiseases,
+        date: dateStr,
+        time: window.selectedTime,
+        status: "confirmed"
+      };
+
+      // Set slot as locally booked just in case
+      bookedSlots.add(slotKey);
+      updateTimeSlots();
+      renderCalendar();
+
+      // Write to cloud (other clients will automatically disable this slot)
+      await saveAppointmentToCloud(slotKey, bookingData);
+
+      // Format WhatsApp Message
+      const options = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+      const formattedDate = window.selectedDate.toLocaleDateString('es-MX', options);
+      
+      const hourNum = parseInt(window.selectedTime.split(":")[0]);
+      const suffix = hourNum >= 12 ? "PM" : "AM";
+      const readableHour = `${hourNum > 12 ? hourNum - 12 : hourNum}:00 ${suffix}`;
+
+      const textMessage = `¡Hola! Me gustaría agendar una cita en Podología Integral. Aquí están mis datos:
+
+👣 *Servicio solicitado:* ${window.selectedService}
+🏠 *Tipo de Servicio:* ${window.serviceMode}
+
+📋 *Datos Médicos:*
+- Diabético: ${window.isDiabetic}
+- Problemas Renales: ${window.hasKidneyProblems}
+- Edad: ${window.patientAge} años
+- Otras condiciones: ${window.otherDiseases}
+
+📅 *Cita Programada:*
+- Día: ${formattedDate}
+- Hora: ${readableHour}`;
+
+      // Build safe URL
+      const encodedText = encodeURIComponent(textMessage);
+      const waUrl = `https://wa.me/522221706475?text=${encodedText}`;
+
+      // Close modal
+      closeConfirmationModal();
+
+      // Success toast trigger
+      showToast("¡Cita agendada y bloqueada en la nube! Redirigiendo...", false);
+
+      // Open WhatsApp after a small delay
+      setTimeout(() => {
+        window.open(waUrl, '_blank');
+      }, 1000);
+
+      // Reset Form Steps after scheduling
+      setTimeout(() => {
+        // Clear variables
+        window.selectedDate = null;
+        window.selectedTime = null;
+        document.getElementById('survey-age').value = "";
+        document.getElementById('survey-diseases').value = "";
+        goToStep(1);
+        if (confirmBtn) confirmBtn.disabled = false;
+        if (cancelBtn) cancelBtn.disabled = false;
+      }, 1500);
+    }
+  </script>
+</body>
+</html>
